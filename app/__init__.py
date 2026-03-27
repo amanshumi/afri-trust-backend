@@ -1,0 +1,1 @@
+"""AfriTrust API application package."""
